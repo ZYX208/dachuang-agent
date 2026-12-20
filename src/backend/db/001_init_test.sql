@@ -3,7 +3,7 @@
 -- 说明：本周只验证“能建、能写、能查、能改”，第 2 周起由 Alembic 迁移接管正式表结构。
 -- 脚本可重复执行：开头先删表，重复运行不会报错。
 
-\set ON_ERROR_STOP on   #如果是在DBeavor中运行，这行要去掉
+\set ON_ERROR_STOP on
 SET client_encoding TO 'UTF8';
 
 DROP TABLE IF EXISTS test_accounts;

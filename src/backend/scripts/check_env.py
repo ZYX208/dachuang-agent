@@ -1,12 +1,9 @@
 # -*- coding: utf-8 -*-
-"""第 15 周环境自检。
+"""check_env.py —— 环境自检脚本（只读，不连接数据库、不改任何配置）。
 
-只做三件事：看 Python 版本、看 Git 与 psql 是否在 PATH 里、汇总结果。
-不连接数据库、不写文件、不改任何配置，可以放心反复运行。
-
-用法：
-    python backend/scripts/check_env.py
-"""
+检查 Python 版本（要求 >=3.11）、Git 是否在 PATH、psql 是否可用（PATH 找不到时自动去
+C:/Program Files/PostgreSQL/*/bin 下找），逐项打印 [OK]/[WARN]/[FAIL] 并汇总。
+用法（仓库根目录）：python src/backend/scripts/check_env.py"""
 import glob
 import os
 import platform
